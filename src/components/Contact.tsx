@@ -65,21 +65,7 @@ export function Contact() {
               </div>
             </div>
 
-            <div className="mt-6 pt-4 border-t border-zinc-850/80 flex items-center justify-between gap-3">
-              <a
-                href={`mailto:${personalInfo.email}?subject=${encodeURIComponent(
-                  "Software Engineering Opportunity"
-                )}`}
-                className={cn(
-                  "inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-semibold rounded-lg transition-all",
-                  "bg-violet-600 hover:bg-violet-500 text-white shadow-sm shadow-violet-950/50",
-                  "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
-                )}
-              >
-                <span>Compose Mail</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-
+            <div className="mt-6 pt-4 border-t border-zinc-850/80 flex items-center justify-end gap-3">
               <CopyButton
                 textToCopy={personalInfo.email}
                 label="Copy Email"

@@ -116,7 +116,7 @@ export function Hero() {
             {resumeDownloaded && (
               <div className="mt-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-emerald-950/60 border border-emerald-800/80 text-emerald-300 text-xs">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                <span>Resume PDF download started (/public/resume.pdf)</span>
+                <span>Resume PDF download started (/resume/resume.pdf)</span>
               </div>
             )}
 

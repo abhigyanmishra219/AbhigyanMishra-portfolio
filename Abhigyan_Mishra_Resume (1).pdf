@@ -1,0 +1,138 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2536 >>
+stream
+BT
+/F1 24 Tf
+50 740 Td
+(ABHIGYAN MISHRA) Tj
+ET
+BT
+/F1 12 Tf
+50 715 Td
+(Software Engineer | Full-Stack Developer) Tj
+ET
+BT
+/F1 10 Tf
+50 695 Td
+(Email: abhigyanmishra026@gmail.com | Phone: +91 9555536312 | Location: India) Tj
+ET
+BT
+/F1 10 Tf
+50 680 Td
+(LinkedIn: linkedin.com/in/abhigyanmishra06 | GitHub: github.com/abhigyanmishra219) Tj
+ET
+BT
+/F1 14 Tf
+50 645 Td
+(PROFESSIONAL SUMMARY) Tj
+ET
+BT
+/F1 10 Tf
+50 625 Td
+(Software engineer experienced in building and deploying production web applications,) Tj
+50 610 Td
+(scalable business platforms, and responsive user interfaces. Skilled in Next.js, React, TypeScript,) Tj
+50 595 Td
+(backend development, database design, API integrations, authentication, and deployment.) Tj
+ET
+BT
+/F1 14 Tf
+50 565 Td
+(EXPERIENCE) Tj
+ET
+BT
+/F1 11 Tf
+50 545 Td
+(Full-Stack Developer (Sole Engineer) - Digifootprints | May 2026 - September 2026) Tj
+ET
+BT
+/F1 9 Tf
+60 530 Td
+(- Spearheaded end-to-end engineering and production deployment of client web solutions.) Tj
+60 518 Td
+(- Architected responsive, accessible UI components with Next.js, TypeScript, and modern styling.) Tj
+60 506 Td
+(- Designed RESTful API integrations and database schemas for seamless data synchronization.) Tj
+ET
+BT
+/F1 11 Tf
+50 480 Td
+(Software Development Trainee - Explorin | July 2025 - August 2025) Tj
+ET
+BT
+/F1 9 Tf
+60 465 Td
+(- Focused on modern software engineering paradigms, component lifecycle, and data structures.) Tj
+60 453 Td
+(- Developed reusable UI modules adhering to clean code standards and responsive patterns.) Tj
+ET
+BT
+/F1 14 Tf
+50 420 Td
+(SELECTED PROJECTS) Tj
+ET
+BT
+/F1 10 Tf
+50 400 Td
+(1. Lead2Ledger CRM - https://lead2leadure.in | Next.js, TypeScript, Tailwind CSS, REST APIs) Tj
+50 382 Td
+(2. Dhurava ERP - https://erp.dhurava.com | Next.js, TypeScript, Tailwind CSS, REST APIs) Tj
+50 364 Td
+(3. Uttarakhand Rugby Association - https://www.uttarakhandrugbyassociation.in/ | React, Next.js, Tailwind) Tj
+50 346 Td
+(4. Hotel Management System | Next.js, shadcn/ui, Prisma, MongoDB) Tj
+ET
+BT
+/F1 14 Tf
+50 310 Td
+(EDUCATION) Tj
+ET
+BT
+/F1 10 Tf
+50 290 Td
+(B.Tech in Computer Science and Engineering - Roorkee Institute of Technology | 2023 - 2027) Tj
+ET
+BT
+/F1 14 Tf
+50 255 Td
+(TECHNICAL SKILLS) Tj
+ET
+BT
+/F1 9 Tf
+50 235 Td
+(Languages: JavaScript, TypeScript, Java, C++, HTML5, CSS3) Tj
+50 220 Td
+(Frontend: React, Next.js, Tailwind CSS, shadcn/ui, Radix UI) Tj
+50 205 Td
+(Backend & DB: Node.js, REST APIs, MongoDB, Prisma, JWT) Tj
+50 190 Td
+(Tools: Git, GitHub, Turbopack, Postman, Web Accessibility) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002829 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2899
+%%EOF

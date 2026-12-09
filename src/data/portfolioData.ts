@@ -42,7 +42,7 @@ export const personalInfo = {
   phoneDisplay: "+91 95555 36312",
   github: "https://github.com/abhigyanmishra219",
   linkedin: "https://linkedin.com/in/abhigyanmishra06",
-  resumePath: "/resume/resume.pdf",
+  resumePath: "/api/resume",
   bio: "Software engineer experienced in building and deploying production web applications, scalable business platforms, and responsive user interfaces. Skilled in Next.js, React, TypeScript, backend development, database design, API integrations, authentication, and deployment. Focused on building reliable, secure, and user-friendly software solutions.",
   about: "Software engineer with proven experience in building and shipping production web applications. Having worked as a sole engineer delivering client systems, I take ownership of the full development lifecycle—from responsive UI architecture and component modularity to backend APIs, database design, and production deployment.",
 };
